@@ -89,10 +89,13 @@ retraining. The FaceForensics++ videos and the extracted crops are not, since
 FF++ requires its own access agreement. `src/extract_faces.py` and
 `src/train.py` are here for anyone reproducing from the raw videos.
 
-The test set is 3,000 crops from 150 clips, formed by 30 target identities
-crossed with four manipulations and the matching real video, at 20 crops per
-clip. Linking each target to its source video collapses those 30 groups into 29
-connected components, which is the unit the paper resamples. The split manifest
+The test set is 3,000 crops from 150 clips, formed by 30 target videos crossed
+with four manipulations and the matching real video, at 20 crops per clip.
+Linking each target to its source video collapses those 30 groups into 29
+connected components, which is the unit the paper resamples. Following
+`src/clusters.py`, these are **source-target components, not verified human
+identities**. The split is video disjoint, not identity disjoint: for 28 of the
+30 test targets the source video used to build the fakes sits in training. The split manifest
 is `results/reference/ffpp_c40_vid_seed0_test_split.json` and the training
 configuration is `results/reference/train_args_c40_vid.json`.
 

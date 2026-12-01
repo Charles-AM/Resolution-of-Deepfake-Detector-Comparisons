@@ -86,8 +86,17 @@ The older dumps do not. That column is the quickest way to tell them apart.
 
 The prediction dumps are included, so every analysis in the paper runs without
 retraining. The FaceForensics++ videos and the extracted crops are not, since
-FF++ requires its own access agreement. `src/extract_faces.py` and
-`src/train.py` are here for anyone reproducing from the raw videos.
+FF++ requires its own access agreement. `src/extract_faces_v2.py` and
+`src/train.py` are here for anyone reproducing from the raw videos. The crops
+behind every result were made with
+
+```bash
+python -m src.extract_faces_v2 --size 160 --every 12 --max-per-video 20
+```
+
+over 150 source-target pairs, giving 30,000 crops. Those are split 80/10/10 by
+crop count with no video crossing a split: 24,000 train, 3,000 validation (used
+only to select the best checkpoint by ROC-AUC) and 3,000 test.
 
 The test set is 3,000 crops from 150 clips, formed by 30 target videos crossed
 with four manipulations and the matching real video, at 20 crops per clip.

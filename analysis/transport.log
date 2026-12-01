@@ -1,0 +1,22 @@
+FAD           a=0.005606 b=0.000611 c=0.055483   LOO med  2.2% max  5.1%   [17s]
+NPR-c1        a=0.036054 b=0.069617 c=0.150378   LOO med  2.6% max  6.3%   [17s]
+NPR-c2        a=0.075629 b=0.062738 c=0.051635   LOO med  1.6% max  5.2%   [16s]
+NPR-c1 s1-4   a=0.048728 b=-0.000253 c=0.055313   LOO med  1.3% max  3.3%   [11s]
+NPR-c2 s1-4   a=0.068508 b=0.004025 c=0.063305   LOO med  1.1% max  3.2%   [11s]
+
+cross-prediction (coefficients from SRC applied to DST grid)
+  NPR-c1    -> NPR-c2     median   3.8%  max   8.2%
+  NPR-c2    -> NPR-c1     median   1.9%  max   8.7%
+  FAD       -> NPR-c1     median  75.8%  max  81.1%
+  FAD       -> NPR-c2     median  75.3%  max  80.2%
+  NPR-c1    -> FAD        median 319.9%  max 395.0%
+
+collapsed-run stratification: half-width by whether seed 0 is in the run subset
+  NPR-c1 R=2: with seed0 n=4 median 0.2206 | without n=6 median 0.0516
+  NPR-c1 R=3: with seed0 n=6 median 0.1863 | without n=4 median 0.0477
+  NPR-c1 R=4: with seed0 n=4 median 0.1489 | without n=1 median 0.0448
+  NPR-c2 R=2: with seed0 n=4 median 0.2011 | without n=6 median 0.0694
+  NPR-c2 R=3: with seed0 n=6 median 0.1722 | without n=4 median 0.0670
+  NPR-c2 R=4: with seed0 n=4 median 0.1441 | without n=1 median 0.0625
+
+done

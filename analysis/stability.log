@@ -1,0 +1,28 @@
+
+=== 20 grid fits at 4,000 replicates  [326s] ===
+FORWARD  predicted half-width
+  C= 29 R= 5  median 0.0268  IQR [0.0265, 0.0270]  spread  1.9%   (observed 0.0269)
+  C= 29 R= 3  median 0.0322  IQR [0.0320, 0.0326]  spread  1.7%
+  C=100 R=10  median 0.0136  IQR [0.0133, 0.0141]  spread  6.4%
+  C=200 R=20  median 0.0089  IQR [0.0087, 0.0094]  spread  8.1%
+INVERSE  components needed for h <= 0.014
+     R=3  median      771  IQR [559, 1,375]   unresolvable in 85% of fits
+     R=5  median      270  IQR [222, 546]
+    R=10  median       91  IQR [86, 104]
+    R=20  median       57  IQR [55, 60]
+    R=50  median       42  IQR [40, 45]
+  model-implied minimum runs for a finite solution: median 3.4  IQR [3.0, 4.2]
+
+=== 6 grid fits at 16,000 replicates  [390s] ===
+FORWARD  predicted half-width
+  C= 29 R= 5  median 0.0267  IQR [0.0266, 0.0268]  spread  0.9%   (observed 0.0269)
+  C= 29 R= 3  median 0.0324  IQR [0.0322, 0.0324]  spread  0.8%
+  C=100 R=10  median 0.0135  IQR [0.0134, 0.0138]  spread  3.0%
+  C=200 R=20  median 0.0088  IQR [0.0088, 0.0091]  spread  3.9%
+INVERSE  components needed for h <= 0.014
+     R=3  no finite solution in any fit
+     R=5  median      304  IQR [250, 359]
+    R=10  median       89  IQR [88, 96]
+    R=20  median       55  IQR [52, 57]
+    R=50  median       40  IQR [38, 41]
+  model-implied minimum runs for a finite solution: median 3.6  IQR [3.3, 3.8]

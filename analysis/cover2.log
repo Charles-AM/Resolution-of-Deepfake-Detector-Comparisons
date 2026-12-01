@@ -1,0 +1,15 @@
+theta = -0.00917   (29 components, 5 runs)
+
+-- A. bootstrap-world (components drawn WITH replacement) --
+with-repl C=29 R=5         cov  98.2%  misses below/above   6/3    hw med 0.0321 [p10 0.0250, p90 0.0423]  [117s]
+
+-- B. finite-population (C distinct components, all 5 runs kept) --
+no-repl C=10 R=5           cov 100.0%  misses below/above   0/0    hw med 0.0532 [p10 0.0411, p90 0.0668]  [92s]
+no-repl C=15 R=5           cov  99.8%  misses below/above   0/1    hw med 0.0421 [p10 0.0341, p90 0.0519]  [97s]
+no-repl C=20 R=5           cov 100.0%  misses below/above   0/0    hw med 0.0364 [p10 0.0303, p90 0.0440]  [101s]
+
+-- C. inner-replicate sensitivity at C=29 R=5, with replacement --
+inner=250                  cov  98.0%  misses below/above   2/6    hw med 0.0318 [p10 0.0247, p90 0.0413]  [22s]
+inner=4000                 cov  99.3%  misses below/above   0/1    hw med 0.0323 [p10 0.0251, p90 0.0417]  [135s]
+
+done

@@ -1,0 +1,6 @@
+population: 29 components, 5 runs,  theta = -0.00917
+C=29 R=5:  coverage  98.4%  +/-0.6   bias -0.00052   mean hw 0.0332   [119s]
+C=29 R=3:  coverage  97.6%  +/-0.7   bias -0.00047   mean hw 0.0393   [72s]
+C=20 R=5:  coverage  98.6%  +/-0.5   bias -0.00083   mean hw 0.0396   [100s]
+C=10 R=5:  coverage  99.6%  +/-0.3   bias +0.00009   mean hw 0.0552   [90s]
+done

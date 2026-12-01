@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+out/
+# LaTeX build products (main.pdf is committed deliberately)
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.toc
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.synctex.gz
+analysis/figures/*.pdf
+analysis/figures/*.png

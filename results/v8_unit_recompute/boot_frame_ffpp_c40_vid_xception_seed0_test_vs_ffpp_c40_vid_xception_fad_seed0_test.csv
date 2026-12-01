@@ -1,0 +1,5 @@
+unit,n_units,n_items,auc_a,auc_b,stratified,diff,ci_lo,ci_hi,se,n_boot_used,n_boot_skipped,aggregate,equivalent_0.014,excludes_0.014
+frame,3000,3000,0.7971,0.811,False,0.014,0.0025,0.0251,0.0058,2000,0,frame,False,False
+video,150,3000,0.7971,0.811,False,0.014,-0.0221,0.0491,0.0181,2000,0,frame,False,False
+target,30,3000,0.7971,0.811,False,0.014,-0.0176,0.0444,0.0159,2000,0,frame,False,False
+component,29,3000,0.7971,0.811,False,0.014,-0.0166,0.0455,0.0162,2000,0,frame,False,False

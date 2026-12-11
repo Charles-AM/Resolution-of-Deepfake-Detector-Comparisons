@@ -23,7 +23,7 @@ bootstrap resamples. `results/predictions_v8/`, `results/v8_unit_recompute/`.
 components and 5 training runs together, with the two conditional variants that
 hold one factor fixed. `results/canonical.json`, `results/analysis/crossed/`.
 
-** A comparison-specific resolution map predicts how many independent test components and training runs are needed to measure an architectural effect with a chosen precision
+**The resolution map.** A comparison-specific resolution map predicts how many independent test components and training runs are needed to measure an architectural effect with a chosen precision
 
 **Aggregation space.** Averaging frame scores in logit space against
 probability space. `results/analysis/agg_space/`.

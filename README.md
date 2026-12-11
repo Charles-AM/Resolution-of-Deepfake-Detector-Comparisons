@@ -1,9 +1,9 @@
 # Resolution of Deepfake-Detector Comparisons
 
 Code, data and results for a study of how evaluation choices change what a
-detector comparison can establish. The write-up is not here.
+detector comparison can establish.
 
-Everything compares Xception against Xception with a frequency-aware
+Compares Xception against Xception with a frequency-aware
 decomposition front end, on FaceForensics++ at c40. NPR is a supplementary
 case.
 
@@ -22,6 +22,8 @@ bootstrap resamples. `results/predictions_v8/`, `results/v8_unit_recompute/`.
 **The primary comparison.** A crossed bootstrap resampling 29 source-target
 components and 5 training runs together, with the two conditional variants that
 hold one factor fixed. `results/canonical.json`, `results/analysis/crossed/`.
+
+** A comparison-specific resolution map predicts how many independent test components and training runs are needed to measure an architectural effect with a chosen precision
 
 **Aggregation space.** Averaging frame scores in logit space against
 probability space. `results/analysis/agg_space/`.
@@ -55,14 +57,6 @@ components once each target is linked to its source. Following
 identities**: the split is video-disjoint rather than identity-disjoint, and for
 28 of the 30 test targets the source video sits in training.
 
-## One warning
-
-`results/predictions/` from the main repository is deliberately absent. It is
-the earlier varying-split campaign, where each seed drew its own split. On seed
-0 it gives a paired difference of −0.0196 where the fixed-split run gives
-+0.0140. Opposite signs, so do not mix them. Fixed-split dumps carry a
-`split_seed` column and the older ones do not, which is the quickest way to tell
-them apart.
 
 ## Install
 

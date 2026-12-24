@@ -4,16 +4,21 @@ Code, data and results for a study of how evaluation choices change what a
 detector comparison can establish.
 
 Compares Xception against Xception with a frequency-aware
-decomposition front end, on FaceForensics++ at c40. NPR is a supplementary
-case.
+decomposition front end, on FaceForensics++. The split policy experiment runs
+at both c23 and c40; everything else is at c40. NPR is a supplementary case.
 
 ## The experiments
 
-**Split policy.** Three architectures, ResNet-18, Xception and Xception + FAD,
-under two split policies: test crops drawn at random from the pool, and splits
-where no video crosses the boundary. Three seeds each.
-`results/in_domain_c40/` is the crop-randomised arm, `results/in_domain_c40_vid/`
-the video-disjoint one.
+**Split policy, at two compression levels.** Three architectures, ResNet-18,
+Xception and Xception + FAD, under two split policies: test crops drawn at
+random from the pool, and splits where no video crosses the boundary. Three
+seeds each, run at both c23 and c40, so the protocol gap can be compared across
+compression. At c40, `results/in_domain_c40/` is the crop-randomised arm and
+`results/in_domain_c40_vid/` the video-disjoint one. At c23, `results/in_domain/`
+is the crop-randomised arm, keeping the name it has in the main repository, and
+`results/in_domain_c23_vid/` the video-disjoint one. The gap is +0.0955,
++0.0814 and +0.0780 at c23 against +0.1921, +0.1764 and +0.1817 at c40, so
+heavier compression enlarges it by 0.095 to 0.104 across all three.
 
 **Reporting choices on one fixed split.** The same predictions analysed eight
 ways, varying how frame scores are pooled into video scores and what unit the

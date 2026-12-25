@@ -1,9 +1,10 @@
 """Numerical-stability analysis of the resolution map (FAD).
 Forward prediction vs inverse design requirement, over repeated grid bootstraps."""
+_ROOT = __import__("pathlib").Path(__file__).resolve().parents[1]
 import sys, numpy as np, json, time
 from scipy.optimize import nnls
-sys.path.insert(0,"/Users/charlie/Downloads/DEEPFAKE TRACER")
-exec(open("transport.py").read().split("grids, coefs = {}")[0])
+sys.path.insert(0, str(_ROOT))
+exec(open(_ROOT / "analysis" / "transport.py").read().split("grids, coefs = {}")[0])
 Cs=[6,10,14,18,22,26,29]; Rs=[2,3,4,5]; DELTA=0.014
 labels,A,B,idx_of = build(files("predictions_v8","xception"),
                           files("predictions_v8","xception_fad"), None)

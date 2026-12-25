@@ -1,11 +1,12 @@
 """Resolution surface: predicted crossed half-width as a function of
 C (test components) and R (training runs), fitted and validated on V8."""
+_ROOT = __import__("pathlib").Path(__file__).resolve().parents[1]
 import sys, glob, json
 import numpy as np
-sys.path.insert(0, "/Users/charlie/Downloads/DEEPFAKE TRACER")
+sys.path.insert(0, str(_ROOT))
 from src.crossed_boot import load_matched, auc
 
-R0 = "/Users/charlie/Downloads/DEEPFAKE TRACER/results/predictions_v8/"
+R0 = str(_ROOT / "results" / "predictions_v8") + "/"
 a = [p for p in sorted(glob.glob(R0 + "ffpp_c40_vid_xception_seed*_test.csv")) if "fad" not in p]
 b = sorted(glob.glob(R0 + "ffpp_c40_vid_xception_fad_seed*_test.csv"))
 labels, A, B, groups, seeds = load_matched(a, b, aggregate=True, unit="component")

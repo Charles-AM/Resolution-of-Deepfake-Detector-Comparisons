@@ -1,10 +1,11 @@
 """Transportability + cross-execution repeatability of the resolution-surface form.
 Fits h^2 = a/C + b/R + c/(C*R) separately per comparison; cross-predicts."""
+_ROOT = __import__("pathlib").Path(__file__).resolve().parents[1]
 import sys, glob, json, time, itertools
 import numpy as np
-sys.path.insert(0, "/Users/charlie/Downloads/DEEPFAKE TRACER")
+sys.path.insert(0, str(_ROOT))
 from src.crossed_boot import load_matched, auc
-RES = "/Users/charlie/Downloads/DEEPFAKE TRACER/results/"
+RES = str(_ROOT / "results") + "/"
 
 def files(d, arm):
     out = []

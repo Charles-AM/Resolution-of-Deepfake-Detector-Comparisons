@@ -7,6 +7,12 @@ Compares Xception against Xception with a frequency-aware
 decomposition front end, on FaceForensics++. The split policy experiment runs
 at both c23 and c40; everything else is at c40. NPR is a supplementary case.
 
+**Learning rate audit.** A five epoch sweep over three learning rates, run twice
+at identical settings. The two executions disagree in sign at both rates that
+trained, and the highest rate drove the Xception arm to chance with a frozen
+training loss in both. The record in `results/night1/` includes the
+prespecification gap this exposed, declared rather than worked around.
+
 ## The experiments
 
 **Split policy, at two compression levels.** Three architectures, ResNet-18,
